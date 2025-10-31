@@ -1,0 +1,99 @@
+﻿body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f8f9fa;
+}
+
+footer {
+    font-size: 0.9rem;
+}
+
+.navbar-brand {
+    letter-spacing: 0.5px;
+}
+.hero-section {
+    background: linear-gradient(to right, #0d6efd, #6610f2);
+    color: #fff;
+    padding: 100px 0;
+    border-radius: 0.5rem;
+}
+
+.card img {
+    height: 150px;
+    object-fit: cover;
+}
+.hero-banner {
+    background: url('../Images/ransomware-banner.jpg') center/cover no-repeat;
+    height: 350px;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+    border-radius: 12px;
+    margin-bottom: 40px;
+}
+
+.content-section {
+    padding: 40px 0;
+}
+
+    .content-section h2 {
+        color: #222;
+        font-weight: 600;
+        margin-top: 30px;
+    }
+
+    .content-section p,
+    .content-section li {
+        line-height: 1.8;
+        font-size: 16px;
+        color: #444;
+    }
+
+.btn-back {
+    background-color: #f0ad00;
+    border: none;
+    transition: background-color 0.2s ease-in-out;
+}
+
+    .btn-back:hover {
+        background-color: #d89e00;
+    }
+.hero-banner {
+    background: url('../Images/phishing-banner.jpg') center/cover no-repeat;
+    height: 350px;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+    border-radius: 12px;
+    margin-bottom: 40px;
+}
+
+.content-section {
+    padding: 40px 0;
+}
+
+    .content-section h2 {
+        color: #222;
+        font-weight: 600;
+        margin-top: 30px;
+    }
+
+    .content-section p,
+    .content-section li {
+        line-height: 1.8;
+        font-size: 16px;
+        color: #444;
+    }
+
+.btn-back {
+    background-color: #f0ad00;
+    border: none;
+    transition: background-color 0.2s ease-in-out;
+}
+
+    .btn-back:hover {
+        background-color: #d89e00;
+    }
