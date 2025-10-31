@@ -100,7 +100,7 @@ public partial class SecurityAwareness : System.Web.UI.Page
         // 3 -> DangerousPasswordDetails.aspx
         dt.Rows.Add(3, "DangerousPasswordDetails", "Creating Strong Passwords",
             "Tips for generating strong, secure passwords that protect your accounts.",
-            "~/Images/passwords.jpg");
+            "~/Images/password.jpg");
 
         return dt;
     }

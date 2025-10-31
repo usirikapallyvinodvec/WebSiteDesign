@@ -104,8 +104,10 @@
     <Content Include="Admin\AddContent.aspx" />
     <Content Include="Admin\AdminActivityLogs.aspx" />
     <Content Include="Admin\AdminLogs.aspx" />
+    <Content Include="Admin\AdminRegister.aspx" />
     <Content Include="Admin\ContentApproval.aspx" />
     <Content Include="Admin\Dashboard.aspx" />
+    <Content Include="Admin\ForgotPassword.aspx" />
     <Content Include="Admin\Login.aspx" />
     <Content Include="Contact.aspx" />
     <Content Include="Content\bootstrap-grid.css" />
@@ -201,6 +203,7 @@
     <Content Include="Content\bootstrap-grid.min.css.map" />
     <Content Include="Content\bootstrap-grid.css.map" />
     <Content Include="Admin\AdminMaster.Master" />
+    <Content Include="Admin\CaptchaHandler.ashx" />
     <None Include="Scripts\jquery-3.7.0.intellisense.js" />
     <Content Include="Scripts\jquery-3.7.0.js" />
     <Content Include="Scripts\jquery-3.7.0.min.js" />
@@ -272,6 +275,16 @@
     <Compile Include="Admin\AdminMaster.Master.designer.cs">
       <DependentUpon>AdminMaster.Master</DependentUpon>
     </Compile>
+    <Compile Include="Admin\AdminRegister.aspx.cs">
+      <DependentUpon>AdminRegister.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\AdminRegister.aspx.designer.cs">
+      <DependentUpon>AdminRegister.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\CaptchaHandler.ashx.cs">
+      <DependentUpon>CaptchaHandler.ashx</DependentUpon>
+    </Compile>
     <Compile Include="Admin\ContentApproval.aspx.cs">
       <DependentUpon>ContentApproval.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -286,6 +299,13 @@
     <Compile Include="Admin\Dashboard.aspx.designer.cs">
       <DependentUpon>Dashboard.aspx</DependentUpon>
     </Compile>
+    <Compile Include="Admin\ForgotPassword.aspx.cs">
+      <DependentUpon>ForgotPassword.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin\ForgotPassword.aspx.designer.cs">
+      <DependentUpon>ForgotPassword.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Admin\Login.aspx.cs">
       <DependentUpon>Login.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -298,6 +318,7 @@
     </Content>
     <Content Include="App_Code\ActivityLogger.cs" />
     <Content Include="App_Code\ErrorHandler.cs" />
+    <Content Include="App_Code\EncryptionDecryption.cs" />
     <Compile Include="App_Start\BundleConfig.cs" />
     <Compile Include="About.aspx.cs">
       <DependentUpon>About.aspx</DependentUpon>
